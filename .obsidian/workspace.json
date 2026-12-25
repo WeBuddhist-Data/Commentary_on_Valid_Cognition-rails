@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/ཚད་མ་རྣམ་འགྲེལ།.md",
+                "file": "1-SOURCES/Commentaries/དཀའ་འགྲེལ་དགོངས་པ་རབ་གསལ།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ཚད་མ་རྣམ་འགྲེལ།"
+              "title": "དཀའ་འགྲེལ་དགོངས་པ་རབ་གསལ།"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 335.2831382751465
+    "width": 200
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1-SOURCES/Text/ཚད་མ་རྣམ་འགྲེལ།.md",
+                "file": "1-SOURCES/Commentaries/དཀའ་འགྲེལ་དགོངས་པ་རབ་གསལ།.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -191,7 +191,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -212,7 +212,10 @@
   },
   "active": "37a17aad93769ba6",
   "lastOpenFiles": [
-    "1-SOURCES/Commentaries/དགེ་བའི་བློ་གྲོས་ཀྱི་ཚད་མ་རྣམ་འགྲེལ་གྱི་འགྲེལ་པ།.md",
+    "1-SOURCES/Commentaries/རྣམ་འགྲེལ་ཐར་ལམ་གསལ་བྱེད།.md",
+    "1-SOURCES/Commentaries/ཚད་མ་རྣམ་འགྲེལ་གྱི་འགྲེལ་པ་ལེགས་བཤད་སྣང་བའི་གཏེར།.md",
+    "1-SOURCES/Commentaries/ལྷ་དབང་བློའི་ཚད་མ་རྣམ་འགྲེལ་གྱི་འགྲེལ་པ།.md",
+    "1-SOURCES/Text/ཚད་མ་རྣམ་འགྲེལ།.md",
     "4-SYSTEM/Skills/Transclusion-rootext-into-commentaries/scripts/03_blank_before_sachad.py",
     "4-SYSTEM/Skills/Transclusion-rootext-into-commentaries/scripts/02_remove_blank_before_transclusions.py",
     "4-SYSTEM/Skills/Transclusion-rootext-into-commentaries/scripts/01_transclude_verses.py",
@@ -233,10 +236,7 @@
     "Untitled 2.base",
     "Untitled 1.base",
     "Untitled.base",
-    "1-SOURCES/Commentaries/ཚད་མ་རྣམ་འགྲེལ་གྱི་འགྲེལ་པ་ལེགས་བཤད་སྣང་བའི་གཏེར།.md",
-    "1-SOURCES/Commentaries/རྣམ་འགྲེལ་ཐར་ལམ་གསལ་བྱེད།.md",
     "1-SOURCES/Commentaries/དཀའ་འགྲེལ་དགོངས་པ་རབ་གསལ།.md",
-    "1-SOURCES/Text/ཚད་མ་རྣམ་འགྲེལ།.md",
     "gemini-scribe/Scheduled-Tasks/Runs",
     "0-INBOX/temp/TOC-legs-bshad-snang-ba-gter/enumerations/chunk_022.md",
     "0-INBOX/temp/TOC-legs-bshad-snang-ba-gter/enumerations/chunk_025.md",
