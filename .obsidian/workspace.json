@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/ཚད་མ་རྣམ་འགྲེལ་གྱི་འགྲེལ་པ། སྨད་ཆ།.md",
+                "file": "1-SOURCES/Text/ཚད་མ་རྣམ་འགྲེལ།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ཚད་མ་རྣམ་འགྲེལ་གྱི་འགྲེལ་པ། སྨད་ཆ།"
+              "title": "ཚད་མ་རྣམ་འགྲེལ།"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 228.71743392944336
+    "width": 335.2831382751465
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1-SOURCES/Commentaries/ཚད་མ་རྣམ་འགྲེལ་གྱི་འགྲེལ་པ། སྨད་ཆ།.md",
+                "file": "1-SOURCES/Text/ཚད་མ་རྣམ་འགྲེལ།.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -212,8 +212,24 @@
   },
   "active": "37a17aad93769ba6",
   "lastOpenFiles": [
+    "1-SOURCES/Commentaries/དགེ་བའི་བློ་གྲོས་ཀྱི་ཚད་མ་རྣམ་འགྲེལ་གྱི་འགྲེལ་པ།.md",
+    "4-SYSTEM/Skills/Transclusion-rootext-into-commentaries/scripts/03_blank_before_sachad.py",
+    "4-SYSTEM/Skills/Transclusion-rootext-into-commentaries/scripts/02_remove_blank_before_transclusions.py",
+    "4-SYSTEM/Skills/Transclusion-rootext-into-commentaries/scripts/01_transclude_verses.py",
+    "4-SYSTEM/Skills/Transclusion-rootext-into-commentaries/scripts",
+    "4-SYSTEM/Skills/Transclusion-rootext-into-commentaries/SKILL.md",
+    "4-SYSTEM/Skills/Transclusion-rootext-into-commentaries",
     "1-SOURCES/Commentaries/ཚད་མ་རྣམ་འགྲེལ་གྱི་འགྲེལ་པ། སྟོད་ཆ།.md",
-    "1-SOURCES/Commentaries/ཚད་མ་རྣམ་འགྲེལ་གྱི་འགྲེལ་པ། སྨད་ཆ།.md",
+    "0-INBOX/ཚད་མ་རྣམ་འགྲེལ་གྱི་འགྲེལ་པ་ལེགས་བཤད་སྣང་བའི་གཏེར།.toc.md",
+    "0-INBOX/TOCs",
+    "0-INBOX/དཀའ་འགྲེལ་དགོངས་པ་རབ་གསལ།.toc.md",
+    "0-INBOX/transclusion-ch1-proposal.md",
+    "0-INBOX/toc-tree-legs-bshad-snang-ba-gter-v2.md",
+    "0-INBOX/toc-tree-dgongs-pa-rab-gsal-v2.md",
+    "0-INBOX/toc-enumerations-legs-bshad-snang-ba-gter-v2.md",
+    "0-INBOX/toc-enumerations-dgongs-pa-rab-gsal-v2.md",
+    "0-INBOX/toc-candidates-legs-bshad-snang-ba-gter-v2.md",
+    "0-INBOX/toc-candidates-dgongs-pa-rab-gsal-v2.md",
     "Untitled 2.base",
     "Untitled 1.base",
     "Untitled.base",
@@ -221,19 +237,7 @@
     "1-SOURCES/Commentaries/རྣམ་འགྲེལ་ཐར་ལམ་གསལ་བྱེད།.md",
     "1-SOURCES/Commentaries/དཀའ་འགྲེལ་དགོངས་པ་རབ་གསལ།.md",
     "1-SOURCES/Text/ཚད་མ་རྣམ་འགྲེལ།.md",
-    "0-INBOX/toc-candidates-dgongs-pa-rab-gsal-v2.md",
-    "0-INBOX/toc-candidates-legs-bshad-snang-ba-gter-v2.md",
-    "0-INBOX/toc-enumerations-dgongs-pa-rab-gsal-v2.md",
-    "0-INBOX/toc-enumerations-legs-bshad-snang-ba-gter-v2.md",
-    "0-INBOX/toc-tree-dgongs-pa-rab-gsal-v2.md",
-    "0-INBOX/toc-tree-legs-bshad-snang-ba-gter-v2.md",
-    "0-INBOX/transclusion-ch1-proposal.md",
-    "0-INBOX/ཚད་མ་རྣམ་འགྲེལ་གྱི་འགྲེལ་པ་ལེགས་བཤད་སྣང་བའི་གཏེར།.toc.md",
-    "0-INBOX/དཀའ་འགྲེལ་དགོངས་པ་རབ་གསལ།.toc.md",
     "gemini-scribe/Scheduled-Tasks/Runs",
-    "gemini-scribe/Skills",
-    "gemini-scribe/Background-Tasks",
-    "gemini-scribe/Agent-Sessions",
     "0-INBOX/temp/TOC-legs-bshad-snang-ba-gter/enumerations/chunk_022.md",
     "0-INBOX/temp/TOC-legs-bshad-snang-ba-gter/enumerations/chunk_025.md",
     "0-INBOX/temp/TOC-legs-bshad-snang-ba-gter/enumerations/chunk_023.md",
@@ -242,10 +246,6 @@
     "0-INBOX/temp/TOC-legs-bshad-snang-ba-gter/enumerations/chunk_015.md",
     "0-INBOX/temp/TOC-legs-bshad-snang-ba-gter/enumerations/chunk_018.md",
     "0-INBOX/temp/TOC-legs-bshad-snang-ba-gter/enumerations/chunk_011.md",
-    "0-INBOX/temp/TOC-legs-bshad-snang-ba-gter/enumerations/chunk_012.md",
-    "0-INBOX/temp/TOC-legs-bshad-snang-ba-gter/enumerations/chunk_013.md",
-    "0-INBOX/temp/TOC-legs-bshad-snang-ba-gter/enumerations/chunk_013.md.tmp.9468.6e476b1bbb00",
-    "0-INBOX/temp/TOC-legs-bshad-snang-ba-gter/candidates/chunk_027.md.tmp.9468.37e03226f1dc",
-    "0-INBOX/temp/TOC-legs-bshad-snang-ba-gter/candidates/chunk_037.md.tmp.9468.55e4bdd5adbf"
+    "0-INBOX/temp/TOC-legs-bshad-snang-ba-gter/enumerations/chunk_012.md"
   ]
 }
